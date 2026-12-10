@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "instagram": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\chomchan\\Downloads\\instagram-mcp-main\\instagram-mcp-main\\ig-mcp\\src\\instagram_mcp_server.py"
+      ],
+      "env": {
+        "INSTAGRAM_ACCESS_TOKEN": "EAAXjlbt6YFMBTAEtIyzMrLjhS1OlyHkc1saGHMLmHNQhNJoVyrNYIwS6YVnKatjRFc3jX8PXNsNv1ELwLuRvAq51ZAwAlCNBgP49iJBykTZC7V6BWqc5cVabhF9CmRAmRnXoRmHgBxvhuZCQjGCbQxqFXK5xAr1XqwpMkINgLECeWSOHrObzoEEFv2m",
+        "FACEBOOK_APP_ID": "1657607118544979",
+        "FACEBOOK_APP_SECRET": "6399e081daf10a3960c7b67b75fd27c0",
+        "LOG_LEVEL": "INFO",
+        "INSTAGRAM_BUSINESS_ACCOUNT_ID": "17841401576503702"
+      }
+    }
+  }
+}
