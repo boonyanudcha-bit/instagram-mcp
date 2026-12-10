@@ -7,7 +7,7 @@ mcp>=1.25.0,<2
 httpx>=0.25.0
 
 # Environment and configuration
-python-dotenv>=1.0.0
+python-dotenv>=1.2.4
 pydantic>=2.5.0
 pydantic-settings>=2.1.0
 
